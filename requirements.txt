@@ -3,7 +3,7 @@ xhtml2pdf>=0.2.11       # Pure Python HTML→PDF (no native deps, easy distribut
 pycairo==1.29.0         # Transitive dependency with good wheel support
 
 # Attachment handling
-openpyxl>=3.1.0         # Excel (.xlsx) files
+openpyxl>=3.1.5         # Excel (.xlsx) files
 python-docx>=0.8.11     # Word (.docx) files
 Pillow>=9.0.0           # Image processing and embedding
 bleach>=5.0.0           # HTML sanitization
