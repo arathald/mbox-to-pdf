@@ -1,5 +1,5 @@
 # Core dependencies
-xhtml2pdf>=0.2.11       # Pure Python HTML→PDF (no native deps, easy distribution)
+xhtml2pdf>=0.2.17       # Pure Python HTML→PDF (no native deps, easy distribution)
 pycairo==1.29.0         # Transitive dependency with good wheel support
 
 # Attachment handling
