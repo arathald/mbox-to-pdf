@@ -9,7 +9,7 @@ Pillow>=9.0.0           # Image processing and embedding
 bleach>=5.0.0           # HTML sanitization
 
 # Testing
-pytest>=9.0.0
+pytest>=9.0.3
 pytest-cov>=7.0.0
 
 # Development
